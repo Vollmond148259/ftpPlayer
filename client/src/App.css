@@ -1,0 +1,80 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.App-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.App-main {
+  flex: 1;
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.App-content {
+  display: flex;
+  gap: 20px;
+  height: calc(100vh - 200px);
+}
+
+.App-sidebar {
+  flex: 0 0 350px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-player {
+  flex: 1;
+  background: #000;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.no-video {
+  color: #666;
+  text-align: center;
+  padding: 40px;
+}
+
+.no-video p {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .App-content {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .App-sidebar {
+    flex: 1;
+    max-height: 400px;
+  }
+  
+  .App-player {
+    min-height: 300px;
+  }
+}
+
